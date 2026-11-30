@@ -1,0 +1,9 @@
+Config,Model,Features,Peak RSS (MiB),Peak RSS before fit (MiB),Peak RSS through fit (MiB),Memory-run Fit Time (s),Memory-run Prediction Time (s)
+All 71,LightGBM,71,273.33,229.69,273.33,0.467,0.021
+All 71,Random Forest,71,274.36,231.02,274.36,1.055,0.016
+Final consensus top-25,LightGBM,25,247.33,234.81,247.3,0.255,0.019
+Final consensus top-25,Random Forest,25,257.25,233.53,257.25,0.872,0.028
+Final consensus top-15,LightGBM,15,238.97,233.36,238.94,0.213,0.015
+Final consensus top-15,Random Forest,15,227.94,225.89,227.94,0.692,0.026
+Paper 13 (partial),LightGBM,13,225.23,214.92,225.23,0.193,0.024
+Paper 13 (partial),Random Forest,13,231.06,219.61,231.06,0.954,0.03

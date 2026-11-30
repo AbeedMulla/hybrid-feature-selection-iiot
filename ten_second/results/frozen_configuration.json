@@ -1,0 +1,93 @@
+{
+  "frozen_at_utc": "2026-11-29T20:03:44+00:00",
+  "holdout_used_before_freezing": false,
+  "split_file": "splits_10sec.npz",
+  "split_file_sha256": "4f241aef566f03e42e4f5672f7112c150395972bac56712ba28cc8bb0387d93c",
+  "training_data": "full 10-s development partition (dev_idx, 23,934 rows)",
+  "evaluation_data": "10-s grouped holdout partition (test_idx, 6,096 rows), evaluated once",
+  "models": {
+    "LightGBM": {
+      "n_estimators": 100,
+      "n_jobs": 2,
+      "verbosity": -1,
+      "random_state": 42
+    },
+    "Random Forest": {
+      "n_estimators": 100,
+      "n_jobs": 2,
+      "random_state": 42
+    },
+    "preprocessing": "SimpleImputer(strategy='median') fitted on training data",
+    "decision_rule": "default predict() (probability 0.5 / majority vote)"
+  },
+  "configurations": {
+    "All 71": "all 71 numerical features",
+    "Final consensus top-25": [
+      "network_packets_all_count",
+      "network_packets_dst_count",
+      "network_packets_src_count",
+      "network_ip-length_avg",
+      "network_packet-size_avg",
+      "network_ports_dst_count",
+      "network_window-size_min",
+      "network_ip-length_max",
+      "network_packet-size_std_deviation",
+      "network_ttl_avg",
+      "network_packet-size_min",
+      "network_payload-length_max",
+      "network_payload-length_avg",
+      "network_tcp-flags_avg",
+      "network_time-delta_avg",
+      "network_time-delta_min",
+      "network_ips_dst_count",
+      "network_tcp-flags-syn_count",
+      "network_ips_all_count",
+      "network_macs_all_count",
+      "network_tcp-flags-ack_count",
+      "network_tcp-flags-rst_count",
+      "network_ip-length_std_deviation",
+      "network_payload-length_std_deviation",
+      "network_ips_src_count"
+    ],
+    "Final consensus top-15": [
+      "network_packets_all_count",
+      "network_packets_dst_count",
+      "network_packets_src_count",
+      "network_ip-length_avg",
+      "network_packet-size_avg",
+      "network_ports_dst_count",
+      "network_window-size_min",
+      "network_ip-length_max",
+      "network_packet-size_std_deviation",
+      "network_ttl_avg",
+      "network_packet-size_min",
+      "network_payload-length_max",
+      "network_payload-length_avg",
+      "network_tcp-flags_avg",
+      "network_time-delta_avg"
+    ],
+    "Paper 13 (partial)": [
+      "log_messages_count",
+      "log_data-ranges_avg",
+      "network_fragmented-packets",
+      "network_interval-packets",
+      "network_packets_all_count",
+      "network_ips_all_count",
+      "network_packet-size_std_deviation",
+      "network_protocols_all_count",
+      "network_time-delta_avg",
+      "network_ttl_avg",
+      "network_window-size_avg",
+      "network_ip-flags_max",
+      "network_tcp-flags-psh_count"
+    ]
+  },
+  "feature_list_sha256": {
+    "top-25": "fef6cc8c096f4ea38251a66c186ff81bd7d725c5cdde573a4e7308f2942d3be8",
+    "top-15": "d81d1695623c3854a0d89c96b808f82b344e64564d743cdd38165b5e4f727d36"
+  },
+  "feature_selection": "r4 hybrid ranking (XGBoost gain, Mutual Information, Linear SVM-RFE, equal-weight normalized rank aggregation) computed inside each grouped training fold; final lists = highest mean consensus score over the 10 folds",
+  "primary_configuration": "LightGBM + final consensus top-25",
+  "reason_for_25_features": "Grouped 10-fold development CV: top-25 was 0.12 pp (LightGBM) and 0.14 pp (Random Forest) below all 71 features in accuracy, with about 33% (LightGBM) / 25% (RF) less training time and no added unavoidable errors (development ceiling 99.87%). Top-17, top-15 and top-12 lost about 1-2.6 pp; top-15 lost 1.87 pp (LightGBM) and 1.63 pp (RF) and was unstable because timing features fell out of the top-15 in 6 of 10 folds. The session-grouping robustness check gave the same ordering. The holdout was not used for this choice.",
+  "secondary_configurations": "All 71 (reference), top-15 (mentor request), Paper 13 (partial comparison: 13 numerical features of Firouzi et al.'s 17; the 4 list-type features are not available as numerical columns)"
+}

@@ -1,0 +1,125 @@
+Window,Scheme,Model,label2,all_zero,rows,errors,error_rate
+10s,grouped,LightGBM,benign,False,10635,72,0.006770098730606488
+10s,grouped,LightGBM,benign,True,309,0,0.0
+10s,grouped,LightGBM,bruteforce,False,280,6,0.02142857142857143
+10s,grouped,LightGBM,bruteforce,True,2,2,1.0
+10s,grouped,LightGBM,ddos,False,2578,0,0.0
+10s,grouped,LightGBM,ddos,True,7,7,1.0
+10s,grouped,LightGBM,dos,False,2619,5,0.0019091256204658267
+10s,grouped,LightGBM,dos,True,5,5,1.0
+10s,grouped,LightGBM,malware,False,1150,17,0.014782608695652174
+10s,grouped,LightGBM,malware,True,1,1,1.0
+10s,grouped,LightGBM,mitm,False,1184,1,0.0008445945945945946
+10s,grouped,LightGBM,recon,False,4802,231,0.048104956268221574
+10s,grouped,LightGBM,recon,True,8,8,1.0
+10s,grouped,LightGBM,web,False,346,34,0.09826589595375723
+10s,grouped,LightGBM,web,True,8,8,1.0
+10s,grouped,Random Forest,benign,False,10635,117,0.011001410437235543
+10s,grouped,Random Forest,benign,True,309,0,0.0
+10s,grouped,Random Forest,bruteforce,False,280,21,0.075
+10s,grouped,Random Forest,bruteforce,True,2,2,1.0
+10s,grouped,Random Forest,ddos,False,2578,3,0.0011636927851047323
+10s,grouped,Random Forest,ddos,True,7,7,1.0
+10s,grouped,Random Forest,dos,False,2619,11,0.004200076365024819
+10s,grouped,Random Forest,dos,True,5,5,1.0
+10s,grouped,Random Forest,malware,False,1150,29,0.025217391304347827
+10s,grouped,Random Forest,malware,True,1,1,1.0
+10s,grouped,Random Forest,mitm,False,1184,15,0.01266891891891892
+10s,grouped,Random Forest,recon,False,4802,325,0.06768013327780091
+10s,grouped,Random Forest,recon,True,8,8,1.0
+10s,grouped,Random Forest,web,False,346,29,0.0838150289017341
+10s,grouped,Random Forest,web,True,8,8,1.0
+10s,row-level,LightGBM,benign,False,10635,63,0.005923836389280677
+10s,row-level,LightGBM,benign,True,309,0,0.0
+10s,row-level,LightGBM,bruteforce,False,280,2,0.007142857142857143
+10s,row-level,LightGBM,bruteforce,True,2,2,1.0
+10s,row-level,LightGBM,ddos,False,2578,1,0.0003878975950349108
+10s,row-level,LightGBM,ddos,True,7,7,1.0
+10s,row-level,LightGBM,dos,False,2619,5,0.0019091256204658267
+10s,row-level,LightGBM,dos,True,5,5,1.0
+10s,row-level,LightGBM,malware,False,1150,18,0.01565217391304348
+10s,row-level,LightGBM,malware,True,1,1,1.0
+10s,row-level,LightGBM,mitm,False,1184,1,0.0008445945945945946
+10s,row-level,LightGBM,recon,False,4802,177,0.03685964181591004
+10s,row-level,LightGBM,recon,True,8,8,1.0
+10s,row-level,LightGBM,web,False,346,19,0.05491329479768786
+10s,row-level,LightGBM,web,True,8,8,1.0
+10s,row-level,Random Forest,benign,False,10635,101,0.009496944052656324
+10s,row-level,Random Forest,benign,True,309,0,0.0
+10s,row-level,Random Forest,bruteforce,False,280,5,0.017857142857142856
+10s,row-level,Random Forest,bruteforce,True,2,2,1.0
+10s,row-level,Random Forest,ddos,False,2578,3,0.0011636927851047323
+10s,row-level,Random Forest,ddos,True,7,7,1.0
+10s,row-level,Random Forest,dos,False,2619,10,0.0038182512409316535
+10s,row-level,Random Forest,dos,True,5,5,1.0
+10s,row-level,Random Forest,malware,False,1150,22,0.019130434782608695
+10s,row-level,Random Forest,malware,True,1,1,1.0
+10s,row-level,Random Forest,mitm,False,1184,4,0.0033783783783783786
+10s,row-level,Random Forest,recon,False,4802,236,0.04914618908788005
+10s,row-level,Random Forest,recon,True,8,8,1.0
+10s,row-level,Random Forest,web,False,346,7,0.02023121387283237
+10s,row-level,Random Forest,web,True,8,8,1.0
+1s,grouped,LightGBM,benign,False,54064,175,0.0032369044095886357
+1s,grouped,LightGBM,benign,True,55376,0,0.0
+1s,grouped,LightGBM,bruteforce,False,1175,23,0.01957446808510638
+1s,grouped,LightGBM,bruteforce,True,330,330,1.0
+1s,grouped,LightGBM,ddos,False,13248,247,0.018644323671497584
+1s,grouped,LightGBM,ddos,True,1153,1153,1.0
+1s,grouped,LightGBM,dos,False,14069,175,0.012438695003198521
+1s,grouped,LightGBM,dos,True,612,612,1.0
+1s,grouped,LightGBM,malware,False,5807,135,0.02324780437403134
+1s,grouped,LightGBM,malware,True,285,285,1.0
+1s,grouped,LightGBM,mitm,False,5993,138,0.023026864675454697
+1s,grouped,LightGBM,mitm,True,415,415,1.0
+1s,grouped,LightGBM,recon,False,22270,1457,0.0654243376740009
+1s,grouped,LightGBM,recon,True,4701,4701,1.0
+1s,grouped,LightGBM,web,False,1936,566,0.29235537190082644
+1s,grouped,LightGBM,web,True,318,318,1.0
+1s,grouped,Random Forest,benign,False,54064,1503,0.027800384729209825
+1s,grouped,Random Forest,benign,True,55376,0,0.0
+1s,grouped,Random Forest,bruteforce,False,1175,39,0.033191489361702124
+1s,grouped,Random Forest,bruteforce,True,330,330,1.0
+1s,grouped,Random Forest,ddos,False,13248,278,0.020984299516908212
+1s,grouped,Random Forest,ddos,True,1153,1153,1.0
+1s,grouped,Random Forest,dos,False,14069,178,0.012651929774681926
+1s,grouped,Random Forest,dos,True,612,612,1.0
+1s,grouped,Random Forest,malware,False,5807,172,0.02961942483209919
+1s,grouped,Random Forest,malware,True,285,285,1.0
+1s,grouped,Random Forest,mitm,False,5993,314,0.05239446020357083
+1s,grouped,Random Forest,mitm,True,415,415,1.0
+1s,grouped,Random Forest,recon,False,22270,1502,0.06744499326448136
+1s,grouped,Random Forest,recon,True,4701,4701,1.0
+1s,grouped,Random Forest,web,False,1936,523,0.27014462809917356
+1s,grouped,Random Forest,web,True,318,318,1.0
+1s,row-level,LightGBM,benign,False,54064,147,0.0027189997040544538
+1s,row-level,LightGBM,benign,True,55376,0,0.0
+1s,row-level,LightGBM,bruteforce,False,1175,21,0.017872340425531916
+1s,row-level,LightGBM,bruteforce,True,330,330,1.0
+1s,row-level,LightGBM,ddos,False,13248,248,0.018719806763285024
+1s,row-level,LightGBM,ddos,True,1153,1153,1.0
+1s,row-level,LightGBM,dos,False,14069,172,0.012225460231715118
+1s,row-level,LightGBM,dos,True,612,612,1.0
+1s,row-level,LightGBM,malware,False,5807,131,0.02255898054072671
+1s,row-level,LightGBM,malware,True,285,285,1.0
+1s,row-level,LightGBM,mitm,False,5993,76,0.012681461705322876
+1s,row-level,LightGBM,mitm,True,415,415,1.0
+1s,row-level,LightGBM,recon,False,22270,1390,0.06241580601706331
+1s,row-level,LightGBM,recon,True,4701,4701,1.0
+1s,row-level,LightGBM,web,False,1936,36,0.01859504132231405
+1s,row-level,LightGBM,web,True,318,318,1.0
+1s,row-level,Random Forest,benign,False,54064,1435,0.02654261615862681
+1s,row-level,Random Forest,benign,True,55376,0,0.0
+1s,row-level,Random Forest,bruteforce,False,1175,37,0.03148936170212766
+1s,row-level,Random Forest,bruteforce,True,330,330,1.0
+1s,row-level,Random Forest,ddos,False,13248,276,0.020833333333333332
+1s,row-level,Random Forest,ddos,True,1153,1153,1.0
+1s,row-level,Random Forest,dos,False,14069,170,0.01208330371739285
+1s,row-level,Random Forest,dos,True,612,612,1.0
+1s,row-level,Random Forest,malware,False,5807,164,0.028241777165489926
+1s,row-level,Random Forest,malware,True,285,285,1.0
+1s,row-level,Random Forest,mitm,False,5993,151,0.02519606207241782
+1s,row-level,Random Forest,mitm,True,415,415,1.0
+1s,row-level,Random Forest,recon,False,22270,1336,0.05999101930848676
+1s,row-level,Random Forest,recon,True,4701,4701,1.0
+1s,row-level,Random Forest,web,False,1936,26,0.013429752066115703
+1s,row-level,Random Forest,web,True,318,318,1.0

@@ -1,0 +1,65 @@
+Config,Model,label2,rows,errors,error_rate,scenarios,scenarios_with_errors
+All 71,LightGBM,benign,2736,23,0.008406432748538011,1,1
+All 71,LightGBM,bruteforce,82,0,0.0,2,0
+All 71,LightGBM,ddos,649,2,0.0030816640986132513,59,2
+All 71,LightGBM,dos,656,2,0.003048780487804878,64,1
+All 71,LightGBM,malware,293,0,0.0,3,0
+All 71,LightGBM,mitm,287,0,0.0,11,0
+All 71,LightGBM,recon,1195,26,0.021757322175732216,73,4
+All 71,LightGBM,web,198,0,0.0,1,0
+All 71,Random Forest,benign,2736,37,0.013523391812865496,1,1
+All 71,Random Forest,bruteforce,82,0,0.0,2,0
+All 71,Random Forest,ddos,649,2,0.0030816640986132513,59,2
+All 71,Random Forest,dos,656,2,0.003048780487804878,64,1
+All 71,Random Forest,malware,293,0,0.0,3,0
+All 71,Random Forest,mitm,287,0,0.0,11,0
+All 71,Random Forest,recon,1195,28,0.023430962343096235,73,4
+All 71,Random Forest,web,198,0,0.0,1,0
+Final consensus top-25,LightGBM,benign,2736,26,0.009502923976608187,1,1
+Final consensus top-25,LightGBM,bruteforce,82,0,0.0,2,0
+Final consensus top-25,LightGBM,ddos,649,2,0.0030816640986132513,59,2
+Final consensus top-25,LightGBM,dos,656,2,0.003048780487804878,64,1
+Final consensus top-25,LightGBM,malware,293,0,0.0,3,0
+Final consensus top-25,LightGBM,mitm,287,0,0.0,11,0
+Final consensus top-25,LightGBM,recon,1195,27,0.022594142259414227,73,4
+Final consensus top-25,LightGBM,web,198,2,0.010101010101010102,1,1
+Final consensus top-25,Random Forest,benign,2736,47,0.017178362573099414,1,1
+Final consensus top-25,Random Forest,bruteforce,82,0,0.0,2,0
+Final consensus top-25,Random Forest,ddos,649,2,0.0030816640986132513,59,2
+Final consensus top-25,Random Forest,dos,656,2,0.003048780487804878,64,1
+Final consensus top-25,Random Forest,malware,293,0,0.0,3,0
+Final consensus top-25,Random Forest,mitm,287,0,0.0,11,0
+Final consensus top-25,Random Forest,recon,1195,26,0.021757322175732216,73,4
+Final consensus top-25,Random Forest,web,198,3,0.015151515151515152,1,1
+Final consensus top-15,LightGBM,benign,2736,27,0.009868421052631578,1,1
+Final consensus top-15,LightGBM,bruteforce,82,0,0.0,2,0
+Final consensus top-15,LightGBM,ddos,649,2,0.0030816640986132513,59,2
+Final consensus top-15,LightGBM,dos,656,2,0.003048780487804878,64,1
+Final consensus top-15,LightGBM,malware,293,0,0.0,3,0
+Final consensus top-15,LightGBM,mitm,287,0,0.0,11,0
+Final consensus top-15,LightGBM,recon,1195,31,0.02594142259414226,73,4
+Final consensus top-15,LightGBM,web,198,0,0.0,1,0
+Final consensus top-15,Random Forest,benign,2736,81,0.029605263157894735,1,1
+Final consensus top-15,Random Forest,bruteforce,82,0,0.0,2,0
+Final consensus top-15,Random Forest,ddos,649,2,0.0030816640986132513,59,2
+Final consensus top-15,Random Forest,dos,656,5,0.007621951219512195,64,2
+Final consensus top-15,Random Forest,malware,293,0,0.0,3,0
+Final consensus top-15,Random Forest,mitm,287,0,0.0,11,0
+Final consensus top-15,Random Forest,recon,1195,34,0.028451882845188285,73,4
+Final consensus top-15,Random Forest,web,198,0,0.0,1,0
+Paper 13 (partial),LightGBM,benign,2736,51,0.01864035087719298,1,1
+Paper 13 (partial),LightGBM,bruteforce,82,8,0.0975609756097561,2,1
+Paper 13 (partial),LightGBM,ddos,649,5,0.007704160246533128,59,2
+Paper 13 (partial),LightGBM,dos,656,2,0.003048780487804878,64,1
+Paper 13 (partial),LightGBM,malware,293,29,0.09897610921501707,3,2
+Paper 13 (partial),LightGBM,mitm,287,42,0.14634146341463414,11,4
+Paper 13 (partial),LightGBM,recon,1195,38,0.031799163179916316,73,6
+Paper 13 (partial),LightGBM,web,198,8,0.04040404040404041,1,1
+Paper 13 (partial),Random Forest,benign,2736,61,0.0222953216374269,1,1
+Paper 13 (partial),Random Forest,bruteforce,82,6,0.07317073170731707,2,1
+Paper 13 (partial),Random Forest,ddos,649,2,0.0030816640986132513,59,2
+Paper 13 (partial),Random Forest,dos,656,2,0.003048780487804878,64,1
+Paper 13 (partial),Random Forest,malware,293,9,0.030716723549488054,3,2
+Paper 13 (partial),Random Forest,mitm,287,23,0.08013937282229965,11,3
+Paper 13 (partial),Random Forest,recon,1195,41,0.03430962343096234,73,5
+Paper 13 (partial),Random Forest,web,198,8,0.04040404040404041,1,1

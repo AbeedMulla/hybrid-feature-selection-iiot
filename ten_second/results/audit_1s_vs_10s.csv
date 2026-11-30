@@ -1,0 +1,25 @@
+,1-second (r4),10-second (r5)
+observations,227191,30030
+benign,136800,13680
+attack,90391,16350
+attack_share,0.39786347170442493,0.5444555444555444
+numerical_features,71,71
+missing_values,0,0
+infinite_values,0,0
+duplicate_rows_beyond_first,79794,475
+duplicate_benign_rows,69852,396
+duplicate_attack_rows,9942,79
+all_zero_benign,69185,394
+all_zero_benign_share,0.5057383040935672,0.028801169590643275
+all_zero_attack,9674,35
+all_zero_attack_share,0.10702392937349957,0.0021406727828746177
+attack_scenarios,936,936
+devices,38,38
+unique_vectors,147397,29555
+conflicting_vectors,10,1
+rows_in_conflicting_vectors,79048,429
+irreducible_errors,9701,35
+accuracy_ceiling,0.9573002451681625,0.9988344988344988
+window_length_s,1.0 (verified on raw file),10.0
+attack_step_s,1.0,5.0
+benign_step_s,1.0,10.0

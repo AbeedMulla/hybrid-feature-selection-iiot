@@ -1,0 +1,55 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+._*
+
+# Dataset files (download from the official source; see README.md)
+dataset/*
+!dataset/README.md
+*.parquet
+*.tar.xz
+*.tar.gz
+*.zip
+*.7z
+attack_data/
+benign_data/
+checksums/
+
+# Credentials and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Per-window predictions and per-record metadata (regenerated locally)
+*predictions*.csv.gz
+ten_second/results/metadata_10sec.csv
+
+# Ten-second split files store per-record scenario names; regenerate locally
+# with 03_create_splits.py and 07_cv_feature_rankings_10s.py
+ten_second/results/splits_*.npz
+
+# Intermediate backups, logs and exploratory work
+ten_second/results/pre_*_backup/
+investigation_1s/
+*_log.txt
+
+# Temporary outputs
+*.log
+*.tmp
+tmp/
+my_figures/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp

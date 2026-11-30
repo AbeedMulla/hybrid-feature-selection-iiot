@@ -1,0 +1,26 @@
+Rank,Final consensus top-25,Final consensus top-15,Paper 13 (partial)
+1,network_packets_all_count,network_packets_all_count,log_messages_count
+2,network_packets_dst_count,network_packets_dst_count,log_data-ranges_avg
+3,network_packets_src_count,network_packets_src_count,network_fragmented-packets
+4,network_ip-length_avg,network_ip-length_avg,network_interval-packets
+5,network_packet-size_avg,network_packet-size_avg,network_packets_all_count
+6,network_ports_dst_count,network_ports_dst_count,network_ips_all_count
+7,network_window-size_min,network_window-size_min,network_packet-size_std_deviation
+8,network_ip-length_max,network_ip-length_max,network_protocols_all_count
+9,network_packet-size_std_deviation,network_packet-size_std_deviation,network_time-delta_avg
+10,network_ttl_avg,network_ttl_avg,network_ttl_avg
+11,network_packet-size_min,network_packet-size_min,network_window-size_avg
+12,network_payload-length_max,network_payload-length_max,network_ip-flags_max
+13,network_payload-length_avg,network_payload-length_avg,network_tcp-flags-psh_count
+14,network_tcp-flags_avg,network_tcp-flags_avg,
+15,network_time-delta_avg,network_time-delta_avg,
+16,network_time-delta_min,,
+17,network_ips_dst_count,,
+18,network_tcp-flags-syn_count,,
+19,network_ips_all_count,,
+20,network_macs_all_count,,
+21,network_tcp-flags-ack_count,,
+22,network_tcp-flags-rst_count,,
+23,network_ip-length_std_deviation,,
+24,network_payload-length_std_deviation,,
+25,network_ips_src_count,,

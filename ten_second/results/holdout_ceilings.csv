@@ -1,0 +1,5 @@
+Partition,Config,Features,unique_vectors,conflicting_vectors,rows_in_conflicting_vectors,irreducible_errors,accuracy_ceiling
+10-s holdout,All 71,71,6004,1,89,4,0.9993438320209974
+10-s holdout,Final consensus top-25,25,6001,1,89,4,0.9993438320209974
+10-s holdout,Final consensus top-15,15,5999,1,89,4,0.9993438320209974
+10-s holdout,Paper 13 (partial),13,6003,1,89,4,0.9993438320209974

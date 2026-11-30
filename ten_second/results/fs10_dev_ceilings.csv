@@ -1,0 +1,7 @@
+Partition,Features,unique_vectors,conflicting_vectors,rows_in_conflicting_vectors,irreducible_errors,accuracy_ceiling
+10-s development (all rows),All 71,23554,1,340,31,0.9987047714548342
+10-s development (all rows),Paper 13 (partial),23552,2,342,32,0.998662989888861
+10-s development (all rows),Final consensus top-25,23553,1,340,31,0.9987047714548342
+10-s development (all rows),Final consensus top-17,23553,1,340,31,0.9987047714548342
+10-s development (all rows),Final consensus top-12,16206,36,4995,629,0.9737193950029247
+10-s development (all rows),Final consensus top-15,23542,2,342,32,0.998662989888861

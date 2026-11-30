@@ -1,0 +1,47 @@
+OK   split file hash equals frozen hash
+OK   frozen top-25 list equals fs10_final_25_features.csv
+OK   frozen top-15 list equals fs10_final_15_features.csv
+OK   All 71 / LightGBM: predictions cover each holdout row exactly once
+OK   All 71 / LightGBM: y_true matches dataset
+OK   All 71 / LightGBM: all metrics and confusion counts recomputed (max diff 0.0e+00)
+OK   All 71 / LightGBM: total time = training + prediction
+OK   All 71 / LightGBM: unavoidable errors (4) and ceiling recomputed
+OK   All 71 / Random Forest: predictions cover each holdout row exactly once
+OK   All 71 / Random Forest: y_true matches dataset
+OK   All 71 / Random Forest: all metrics and confusion counts recomputed (max diff 1.1e-16)
+OK   All 71 / Random Forest: total time = training + prediction
+OK   All 71 / Random Forest: unavoidable errors (4) and ceiling recomputed
+OK   Final consensus top-15 / LightGBM: predictions cover each holdout row exactly once
+OK   Final consensus top-15 / LightGBM: y_true matches dataset
+OK   Final consensus top-15 / LightGBM: all metrics and confusion counts recomputed (max diff 1.1e-16)
+OK   Final consensus top-15 / LightGBM: total time = training + prediction
+OK   Final consensus top-15 / LightGBM: unavoidable errors (4) and ceiling recomputed
+OK   Final consensus top-15 / Random Forest: predictions cover each holdout row exactly once
+OK   Final consensus top-15 / Random Forest: y_true matches dataset
+OK   Final consensus top-15 / Random Forest: all metrics and confusion counts recomputed (max diff 0.0e+00)
+OK   Final consensus top-15 / Random Forest: total time = training + prediction
+OK   Final consensus top-15 / Random Forest: unavoidable errors (4) and ceiling recomputed
+OK   Final consensus top-25 / LightGBM: predictions cover each holdout row exactly once
+OK   Final consensus top-25 / LightGBM: y_true matches dataset
+OK   Final consensus top-25 / LightGBM: all metrics and confusion counts recomputed (max diff 0.0e+00)
+OK   Final consensus top-25 / LightGBM: total time = training + prediction
+OK   Final consensus top-25 / LightGBM: unavoidable errors (4) and ceiling recomputed
+OK   Final consensus top-25 / Random Forest: predictions cover each holdout row exactly once
+OK   Final consensus top-25 / Random Forest: y_true matches dataset
+OK   Final consensus top-25 / Random Forest: all metrics and confusion counts recomputed (max diff 0.0e+00)
+OK   Final consensus top-25 / Random Forest: total time = training + prediction
+OK   Final consensus top-25 / Random Forest: unavoidable errors (4) and ceiling recomputed
+OK   Paper 13 (partial) / LightGBM: predictions cover each holdout row exactly once
+OK   Paper 13 (partial) / LightGBM: y_true matches dataset
+OK   Paper 13 (partial) / LightGBM: all metrics and confusion counts recomputed (max diff 1.1e-16)
+OK   Paper 13 (partial) / LightGBM: total time = training + prediction
+OK   Paper 13 (partial) / LightGBM: unavoidable errors (4) and ceiling recomputed
+OK   Paper 13 (partial) / Random Forest: predictions cover each holdout row exactly once
+OK   Paper 13 (partial) / Random Forest: y_true matches dataset
+OK   Paper 13 (partial) / Random Forest: all metrics and confusion counts recomputed (max diff 0.0e+00)
+OK   Paper 13 (partial) / Random Forest: total time = training + prediction
+OK   Paper 13 (partial) / Random Forest: unavoidable errors (4) and ceiling recomputed
+OK   efficiency reductions recomputed
+OK   study_comparison.csv holdout rows (accuracy, binary F1, weighted F1) match holdout_results.csv
+OK   r4 rows describe the test split as re-used, not single-use
+OK   paper rows do not claim a confirmed averaging or window
